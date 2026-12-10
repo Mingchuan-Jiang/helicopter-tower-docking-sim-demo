@@ -8,8 +8,6 @@
 ---
 
 ## Live System Demo (72 s, 1080p)
-
-> **[Demo Video Placeholder — Drag & Drop MP4 (< 10 MB) Here or Paste YouTube / Bilibili Link]**
  
 https://github.com/user-attachments/assets/c7aa4271-05d7-42c9-9515-210af6db6565
 
