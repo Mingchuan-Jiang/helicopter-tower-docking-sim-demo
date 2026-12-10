@@ -5,6 +5,8 @@
 
 *Note: Full Unreal Engine source code, 3D assets, and model weights are kept private pending journal paper publication. This repository hosts the system overview, live demonstration video, and verified quantitative benchmarks.*
 
+https://github.com/user-attachments/assets/c7aa4271-05d7-42c9-9515-210af6db6565
+
 ---
 
 ## Live System Demo (72 s, 1080p)
