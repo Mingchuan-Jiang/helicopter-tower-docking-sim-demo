@@ -5,21 +5,13 @@
 
 *Note: Full Unreal Engine source code, 3D assets, and model weights are kept private pending journal paper publication. This repository hosts the system overview, live demonstration video, and verified quantitative benchmarks.*
 
-https://github.com/user-attachments/assets/c7aa4271-05d7-42c9-9515-210af6db6565
-
 ---
 
 ## Live System Demo (72 s, 1080p)
 
-<!--
-How to embed your video on GitHub:
-1. Open this README.md in GitHub's web editor (or open any Issue comment box in this repo).
-2. Drag and drop your compressed demo MP4 (< 10 MB) into the editor to generate a GitHub video URL,
-   OR paste your YouTube (Unlisted) / Bilibili link below.
-3. Replace the placeholder line below with the generated video link.
--->
-
 > **[Demo Video Placeholder — Drag & Drop MP4 (< 10 MB) Here or Paste YouTube / Bilibili Link]**
+ 
+https://github.com/user-attachments/assets/c7aa4271-05d7-42c9-9515-210af6db6565
 
 ![5-Phase Live Demo Storyboard](assets/demo_storyboard.png)
 
